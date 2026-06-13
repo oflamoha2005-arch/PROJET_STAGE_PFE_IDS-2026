@@ -1,0 +1,4 @@
+[server]
+gatherUsageStats = false
+[browser]
+gatherUsageStats = false
